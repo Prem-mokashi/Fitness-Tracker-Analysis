@@ -2,7 +2,8 @@
 
 <div align="center">
 
-![Fitness Banner](https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/fitness/fitness.png)
+<!-- Fitness Banner -->
+<h1>🏃‍♂️💪 FITNESS TRACKER DASHBOARD 📊📈</h1>
 
 ![Fitness](https://img.shields.io/badge/Fitness-Tracker-brightgreen?style=for-the-badge&logo=fitbit)
 ![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-yellow?style=for-the-badge&logo=powerbi)
@@ -21,7 +22,7 @@ This project presents a comprehensive **Fitness Tracker Analysis Dashboard** bui
 
 <div align="center">
 
-![Fitness Stats](https://via.placeholder.com/800x200/667eea/FFFFFF?text=📊+3,660+Records+|+👥+1,000+Users+|+📅+365+Days+|+💯+100%25+Complete)
+**📊 3,660 Records | 👥 1,000 Users | 📅 365 Days | 💯 100% Complete**
 
 </div>
 
@@ -222,7 +223,12 @@ mindmap
 <td width="50%">
 
 #### 📈 Daily Activity Trends
-![Activity Chart](https://via.placeholder.com/400x200/4CAF50/FFFFFF?text=Daily+Activity+Trends)
+```
+📈 Daily Activity Trends
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Steps, Calories & Distance Over Time
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Line charts showing steps, calories, and distance
 - Identify peak activity periods
 - Track progress over time
@@ -231,7 +237,12 @@ mindmap
 <td width="50%">
 
 #### 🔥 Calorie Burn Analysis
-![Calorie Chart](https://via.placeholder.com/400x200/FF9800/FFFFFF?text=Calorie+Burn+Analysis)
+```
+🔥 Calorie Burn Analysis
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Expenditure & Activity Correlation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Bar charts comparing expenditure
 - Correlation with activity levels
 - Daily/weekly/monthly views
@@ -242,7 +253,12 @@ mindmap
 <td width="50%">
 
 #### 💤 Sleep Pattern Analysis
-![Sleep Chart](https://via.placeholder.com/400x200/2196F3/FFFFFF?text=Sleep+Pattern+Analysis)
+```
+💤 Sleep Pattern Analysis
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Duration Trends & Quality Metrics
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Sleep duration trends
 - Impact on daily performance
 - Quality metrics
@@ -251,7 +267,12 @@ mindmap
 <td width="50%">
 
 #### ❤️ Heart Rate Monitoring
-![Heart Rate Chart](https://via.placeholder.com/400x200/F44336/FFFFFF?text=Heart+Rate+Monitoring)
+```
+❤️ Heart Rate Monitoring
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Distribution & Health Zone Analysis
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Average heart rate distribution
 - Health zone analysis
 - Resting vs active rates
@@ -262,7 +283,12 @@ mindmap
 <td width="50%">
 
 #### 👥 User Comparison
-![User Comparison](https://via.placeholder.com/400x200/9C27B0/FFFFFF?text=User+Comparison)
+```
+👥 User Comparison
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Performance Metrics & Leaderboards
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Multi-user performance metrics
 - Leaderboards and rankings
 - Peer benchmarking
@@ -271,7 +297,12 @@ mindmap
 <td width="50%">
 
 #### 📅 Time-Based Summaries
-![Summary Chart](https://via.placeholder.com/400x200/00BCD4/FFFFFF?text=Monthly+Weekly+Summary)
+```
+📅 Time-Based Summaries
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Aggregated Statistics & Goals
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 - Aggregated statistics
 - Goal tracking
 - Achievement badges
@@ -309,18 +340,15 @@ graph LR
 <table>
 <tr>
 <td width="33%" align="center">
-<img src="https://via.placeholder.com/100/F2C811/000000?text=💻" alt="Computer"/>
-<br><strong>Power BI Desktop</strong>
+💻<br><strong>Power BI Desktop</strong>
 <br><sub>Latest version recommended</sub>
 </td>
 <td width="33%" align="center">
-<img src="https://via.placeholder.com/100/4CAF50/FFFFFF?text=📊" alt="Data"/>
-<br><strong>Basic Data Skills</strong>
+📊<br><strong>Basic Data Skills</strong>
 <br><sub>Understanding of visualization</sub>
 </td>
 <td width="33%" align="center">
-<img src="https://via.placeholder.com/100/2196F3/FFFFFF?text=🖱️" alt="Mouse"/>
-<br><strong>Interactive Tools</strong>
+🖱️<br><strong>Interactive Tools</strong>
 <br><sub>Mouse & keyboard</sub>
 </td>
 </tr>
@@ -400,7 +428,7 @@ graph TB
 
 ### 🎯 For Individuals
 
-![Individual](https://via.placeholder.com/150/4CAF50/FFFFFF?text=👤)
+**👤**
 
 ✅ Track personal fitness progress  
 ✅ Set and monitor health goals  
@@ -414,7 +442,7 @@ graph TB
 
 ### 🏢 For Organizations
 
-![Organization](https://via.placeholder.com/150/2196F3/FFFFFF?text=🏢)
+**🏢**
 
 ✅ Employee wellness programs  
 ✅ Corporate fitness challenges  
@@ -428,7 +456,7 @@ graph TB
 
 ### 🔬 For Researchers
 
-![Research](https://via.placeholder.com/150/9C27B0/FFFFFF?text=🔬)
+**🔬**
 
 ✅ Population health studies  
 ✅ Activity pattern analysis  
@@ -488,23 +516,19 @@ graph TB
 <table>
 <tr>
 <td align="center" width="25%">
-<img src="https://via.placeholder.com/120/4CAF50/FFFFFF?text=✅" alt="Complete"/>
-<br><strong>100% Complete</strong>
+✅<br><strong>100% Complete</strong>
 <br><sub>No missing values</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://via.placeholder.com/120/2196F3/FFFFFF?text=✓" alt="Validated"/>
-<br><strong>Validated Data</strong>
+✓<br><strong>Validated Data</strong>
 <br><sub>Realistic ranges</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://via.placeholder.com/120/FF9800/FFFFFF?text=📋" alt="Consistent"/>
-<br><strong>Consistent Format</strong>
+📋<br><strong>Consistent Format</strong>
 <br><sub>Standardized structure</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://via.placeholder.com/120/9C27B0/FFFFFF?text=👥" alt="Diverse"/>
-<br><strong>Diverse Sample</strong>
+👥<br><strong>Diverse Sample</strong>
 <br><sub>1,000 users</sub>
 </td>
 </tr>
@@ -644,7 +668,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### ⭐ If you find this project useful, please consider giving it a star!
 
-<img src="https://via.placeholder.com/600x100/667eea/FFFFFF?text=⭐+Star+This+Repo+|+🔔+Watch+for+Updates+|+🍴+Fork+to+Contribute" alt="Support"/>
+**⭐ Star This Repo | 🔔 Watch for Updates | 🍴 Fork to Contribute**
 
 ---
 
@@ -653,20 +677,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <table>
 <tr>
 <td align="center">
-<img src="https://via.placeholder.com/80/4CAF50/FFFFFF?text=💪" alt="Healthy"/>
-<br><strong>Stay Healthy</strong>
+💪<br><strong>Stay Healthy</strong>
 </td>
 <td align="center">
-<img src="https://via.placeholder.com/80/FF9800/FFFFFF?text=🏃" alt="Active"/>
-<br><strong>Stay Active</strong>
+🏃<br><strong>Stay Active</strong>
 </td>
 <td align="center">
-<img src="https://via.placeholder.com/80/2196F3/FFFFFF?text=😊" alt="Happy"/>
-<br><strong>Stay Happy</strong>
+😊<br><strong>Stay Happy</strong>
 </td>
 <td align="center">
-<img src="https://via.placeholder.com/80/9C27B0/FFFFFF?text=📊" alt="Track"/>
-<br><strong>Track Progress</strong>
+📊<br><strong>Track Progress</strong>
 </td>
 </tr>
 </table>
@@ -686,7 +706,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ╚════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://via.placeholder.com/800x2/667eea/667eea" alt="Divider"/>
+---
 
 ### 📊 Project Stats
 
@@ -706,7 +726,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### 🖥️ Main Dashboard Overview
 
-![Dashboard Overview](https://via.placeholder.com/900x500/1a1a2e/eaeaea?text=🏃+Fitness+Tracker+Dashboard+Overview+📊)
+```
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         🏃 FITNESS TRACKER DASHBOARD OVERVIEW 📊              ║
+║                                                               ║
+║              Interactive Power BI Dashboard                   ║
+║         Real-time Filtering & Drill-down Capabilities         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+```
 
 *Interactive Power BI dashboard with real-time filtering and drill-down capabilities*
 
@@ -717,22 +746,22 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <table>
 <tr>
 <td width="50%">
-<img src="https://via.placeholder.com/450x300/16213e/eaeaea?text=📈+Activity+Trends+Chart" alt="Activity Trends"/>
-<p align="center"><strong>Activity Trends Over Time</strong></p>
+📈<br><strong>Activity Trends Over Time</strong>
+<br><sub>Line charts showing progress</sub>
 </td>
 <td width="50%">
-<img src="https://via.placeholder.com/450x300/0f3460/eaeaea?text=👥+User+Performance+Comparison" alt="User Comparison"/>
-<p align="center"><strong>User Performance Comparison</strong></p>
+👥<br><strong>User Performance Comparison</strong>
+<br><sub>Leaderboards & rankings</sub>
 </td>
 </tr>
 <tr>
 <td width="50%">
-<img src="https://via.placeholder.com/450x300/533483/eaeaea?text=💤+Sleep+Analysis+Dashboard" alt="Sleep Analysis"/>
-<p align="center"><strong>Sleep Pattern Analysis</strong></p>
+💤<br><strong>Sleep Pattern Analysis</strong>
+<br><sub>Duration & quality metrics</sub>
 </td>
 <td width="50%">
-<img src="https://via.placeholder.com/450x300/e94560/eaeaea?text=❤️+Heart+Rate+Monitoring" alt="Heart Rate"/>
-<p align="center"><strong>Heart Rate Monitoring</strong></p>
+❤️<br><strong>Heart Rate Monitoring</strong>
+<br><sub>Zone analysis & trends</sub>
 </td>
 </tr>
 </table>
@@ -765,7 +794,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ╚═══════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://via.placeholder.com/800x100/4CAF50/FFFFFF?text=✅+Data+Quality:+100%25+Complete+|+No+Missing+Values+|+Validated+Ranges" alt="Data Quality"/>
+**✅ Data Quality: 100% Complete | No Missing Values | Validated Ranges**
 
 </div>
 
